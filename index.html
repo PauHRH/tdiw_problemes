@@ -2,12 +2,18 @@
 <html>
     <head>
         <!-- completa -->
-         <title>Escola d'Enginyeria</title>
+         <title>UAB/Enginyeria</title>
+         <meta charset="utf-8"/>
     </head>
     <body>
         <!-- SECCIÓ 1 - Capçalera -->
         <header>
             <!-- completa -->
+             <a href="https://www.uab.cat" target="_blank"><img width="300" src="img/uab.png" alt="UAB logo"/></a>
+             <br/><br/>
+             <h1>Escola d'Enginyeria</h1>
+             <p>Benvinguts a l'Escola d'Enginyeria de la UAB</p>
+             <hr/>
         </header>
         <!-- SECCIÓ 2 - Llistat dels diferents graus que ofereix l’escola d’enginyeria -->
         <section>
@@ -15,6 +21,17 @@
                 <h3>Graus disponibles: </h3>
             </header>
             <ul>
+                <li><a href="index.html">Enginyeria Informàtica</a></li>
+                <ul>
+                    <li>Menció Enginyeria del software</li>
+                    <li>Menció Enginuyeria de Computadors</li>
+                    <li>Menció Computació</li>
+                    <li><a href="mencions/TI/index.html">Menció Tecnologies de la informació</a></li>
+                </ul>
+                <li>Enginyeria de Sistemes de Telecomunicació</li>
+                <li>Enginyeria Electrònica de Telecomunicació</li>
+                <li>Enginyeria Química</li>
+            </ul>
                 <!-- completa -->
             </ul>
         </section>
@@ -25,6 +42,23 @@
             </header>
             <p> Si us plau facilita'ns les teves dades </p>
             <form method="post" action="">
+                Nom complet: <input type="text" name="nom"><br/>
+                Password: <input type="password" name="password"><br/>
+                Grau:
+                <select name="grau">
+                    <option value="ei">Enginyeria informàtica</option>
+                </select>
+                <br/><br/>
+                Tria la menció que t'atrau més: <br/><br/>
+                <select name="mencio">
+                    <option value="ti">Menció Tecnologies de la informació</option>
+                    <option value="es">Enginyeria del software</option>
+                    <option value="ec">Enginyeria de Computadors</option>
+                    <option value="c">Computació</option>
+                </select>
+                <br/>
+
+                <input type="submit" value="Registrar-me" />
                 <!-- completa -->
             </form>
             <hr />
@@ -35,12 +69,41 @@
                 <h3>Estadístiques de matriculació per graus</h3>
             </header>
             <table border="1">
+                <tr>
+                    <th colspan="2">Escola d'Enginyeria</th>
+                    <th colspan="2">Ciències</th>
+                </tr>
+                <tr>
+                    <td>Enginyeria Informàtica</td>
+                    <td>300</td>
+                    <td>Matemàtiques</td>
+                    <td>200</td>
+                </tr>
+                <tr>
+                    <td>Enginyeria de Sistemes de Telecomunicació</td>
+                    <td>150</td>
+                    <td rowspan="2">Física</td>
+                    <td rowspan="2">100</td>
+                </tr>
+                <tr>
+                    <td>Enginyeria Química</td>
+                    <td>300</td>
+                </tr>
+                <tr>
+                    <td>Total:</td>
+                    <td>750</td>
+                    <td>Total</td>
+                    <td>300</td>
+                </tr>
                 <!-- completa -->
             </table>
         </section>
         <!-- SECCIÓ 5 - Peu de pàgina -->
         <footer>
             <!-- completa -->
+             <img src="img/campus-e.png" width="200" alt="Campus de l'Escola d'Enginyeria"/>
+             <br/>
+             © Universitat Autònoma de Barcelona. Campus d'Excel·lència
         </footer>
     </body>
 </html>
